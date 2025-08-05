@@ -1,0 +1,91 @@
+  *{
+    padding: 0px;
+    margin: 0px;
+  }
+  #root{
+background-color: rgb(34, 34, 34);
+width: 100%;
+height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+margin: 0%;
+  }
+.ToDoContainer{
+  margin-top: 90px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+max-width: 600px;
+min-width: 350px;
+}
+form{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0px;
+}
+form input{
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 17px;
+  outline: none;
+  border: none  ;
+  box-shadow: 1px 1px 10px rgba(240, 240, 240, 0.582);
+}
+form button{
+  width: 20%;
+  background-color: green;
+  padding: 15px 25px ;
+  border-radius: 5px ;
+cursor: pointer;
+font-size: 17px;
+font-weight: 700;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+height: 100%;
+}
+.Name_Input{
+  width: 50%;
+}
+.Date_Input{
+  width: 30%;
+}
+ul{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+li{
+  list-style: none;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+li div {
+  color: rgb(189, 189, 189);
+  align-items: center;
+  display: flex;
+}
+.Date_div{
+  width: 30%;
+}
+.Name_div{
+  width: 50%;
+}
+ul li button{
+  width: 20%;
+   background-color: red;
+  padding: 15px 25px ;
+  border-radius: 5px ;
+cursor: pointer;
+font-size: 17px;
+font-weight: 700;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+height: 100%;
+}
